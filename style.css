@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-image: url("assets/hero-background.jpg");
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    position: relative;
+}
+
+header .box {
+
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    opacity: 0.74;
+    position: absolute;
+}
+
+nav {
+    padding-top: 14px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 85vw;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo {
+    width: 130px;
+    position: relative;
+}
+
+.buttons {
+    display: flex;
+}
+
+.btn {
+    font-size: 16px;
+    font-weight: 400;
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+    border: none;
+    width: 100px;
+    height: 32px;
+    text-align: start;
+
+}
+
+.language-select {
+    border: .5px solid white;
+    height: 32px;
+    border-radius: 6px;
+    margin-right: 12px;
+    position: relative;
+
+}
+
+.btn-SignIn {
+    width: 75px;
+    height: 32px;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    position: relative;
+    background-color: rgb(229, 9, 20);
+}
+
+.hero {
+    height: 100%;
+    position: relative;
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    z-index: 1;
+}
+
+.hero> :nth-child(1) {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 50px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.hero-btn {
+    color: white;
+    background-color: rgb(236, 12, 23);
+    font-size: 18px;
+    width: 170px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+}
+
+.hero input {
+    margin-right: 5px;
+    color: white;
+    padding-left: 12px;
+    background-color: transparent;
+    height: 49.5px;
+    width: 300px;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+.trending {
+    color: white;
+    position: relative;
+    height: 300px;
+    width: 80vw;
+    margin: auto;
+    padding-top: 40px;
+    overflow: visible;
+}
+
+.trending-row {
+    display: flex;
+    align-items: center;
+    height: 250px;
+    padding-left: 30px;
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+    overflow-y: visible;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+
+}
+
+.trending-row::-webkit-scrollbar {
+    display: none;
+}
+
+
+.card {
+    position: relative;
+    min-width: 140px;
+    height: 196px;
+    overflow: visible;
+    transition: transform 0.3s ease;
+}
+
+
+.card:hover {
+    transform: scale(1.1);
+
+
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+.number {
+    position: absolute;
+    bottom: 15px;
+    left: -20px;
+    font-size: 80px;
+    font-weight: 700;
+    z-index: 2;
+    color: black;
+    -webkit-text-stroke: 2px white;
+}
+
+.more {
+    height: 500px;
+    width: 80vw;
+    margin: auto;
+}
+
+.more-tittle {
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: rgb(255, 255, 255);
+}
+
+.container {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    width: 100%;
+
+}
+
+.boxes {
+    height: 204px;
+    width: 500px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    padding: 24px;
+    position: relative;
+    background: linear-gradient(135deg, #192247 0%, #210e17 100%);
+
+
+}
+
+.boxes h3 {
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 20px;
+
+}
+
+.boxes p {
+    font-weight: 400;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.boxes .img {
+    position: absolute;
+    height: 72px;
+    width: 72px;
+    /* margin-top: 20px; */
+    bottom: 20px;
+    right: 20px;
+}
+
+.faq {
+    height: 612px;
+    width: 80vw;
+    margin: auto;
+}
+
+div h2 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.faq-btn {
+    padding-left: 20px;
+    margin-top: 8px;
+    height: 84px;
+    width: 100%;
+    background-color: #2D2D2D;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.35s ease-out;
+}
+
+.faq-btn:hover {
+    background-color: #414141;
+}
+
+.faq-btn .ques {
+    font-size: 24px;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+}
+
+.faq-btn .img {
+    margin-right: 20px;
+    ;
+}
+
+.aru {
+    margin: auto;
+    margin-bottom: 50px;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.aru h3 {
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.aru input {
+    margin-right: 5px;
+    color: white;
+    padding-left: 12px;
+    background-color: transparent;
+    height: 56px;
+    width: 458px;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+.aru-btn {
+    color: white;
+    background-color: rgb(236, 12, 23);
+    font-size: 18px;
+    width: 170px;
+    height: 56px;
+    border: none;
+    border-radius: 5px;
+}
+
+.footer-container {
+    margin: auto;
+    width: 80vw;
+    height: 500px;
+}
+
+.ques-2 {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.ques-2 a {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.anchor {
+    margin-top: 40px;
+    gap: 200px;
+    display: flex;
+}
+
+.anchor a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-container .language-select {
+    margin-top: 50px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.footer-container p {
+    margin-top: 40px;
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.last {
+    display: flex;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.last p {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.last a {
+    color: rgb(68, 142, 244);
+}
